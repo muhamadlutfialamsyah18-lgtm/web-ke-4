@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" class="dark">
+
+<head>
+    <title>TUGAS CETRAK CETREK</title>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@5.0.0/dist/flowbite.min.css" rel="stylesheet" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+    </style>
+</head>
+
+<body>
+    <div
+        class=" relative bg-white dark:bg-gray-800 dark:text-white flex flex-col items-start min-h-screen justify-start pt-1 pl-4 gap-2">
+        <!-- dark mode -->
+        <span onclick="document.documentElement.classList.toggle('dark')"
+            class="inline-flex justify-center rounded-md bg-indigo-500 p-2 shadow-lg self-start m-2 ml-0 cursor-pointer text-x1">
+            <span class="dark:hidden">🌙</span>
+            <span class="hidden dark:inline">☀️</span>
+        </span>
+        <!-- RUANG KELUARGA START -->
+
+        <div class="flex flex-row justify-center gap-1 box-content border-4 p-4 ml-8 w-fit">
+            <div class="flex flex-col justify-center items-center gap-4">
+                <label for="toggle-grup" class="inline-flex items-center cursor-pointer">
+                    <input type="checkbox" id="toggle-grup" class="sr-only peer" onchange="saklarGrup()">
+                    <div
+                        class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                    </div>
+                    <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                </label>
+                <h1 class="flex justify-center items-center font-bold">RUANG TAMU</h1>
+            </div>
+            <!-- lampu 1 -->
+            <div class="flex flex-col items-center">
+                <img src="assets/images/off.png" class="grayscale" style="width: 100px; height: auto;" alt=""
+                    id="lampu1" />
+                <label for="default-toggle1" class="inline-flex items-center cursor-pointer">
+                    <input type="checkbox" id="default-toggle1" class="sr-only peer" onchange="saklar()">
+                    <div
+                        class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                    </div>
+                    <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                </label>
+            </div>
+
+            <!-- lampu 2 -->
+            <div class="flex flex-col items-center">
+                <img src="assets/images/off.png" class="grayscale" style="width: 100px; height: auto;" alt=""
+                    id="lampu2" />
+                <label for="default-toggle2" class="inline-flex item-center cursor-pointer">
+                    <input type="checkbox" id="default-toggle2" class="sr-only peer" onchange="saklar()">
+                    <div
+                        class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                    </div>
+                    <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                </label>
+            </div>
+
+            <!-- lampu3 -->
+            <div class="flex flex-col items-center">
+                <img src="assets/images/off.png" class="grayscale" style="width: 100px; height: auto;" alt=""
+                    id="lampu3" />
+                <label for="default-toggle3" class="inline-flex items-center cursor-pointer">
+                    <input type="checkbox" id="default-toggle3" class="sr-only peer" onchange="saklar()">
+                    <div
+                        class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                    </div>
+                    <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                </label>
+            </div>
+        </div>
+        <!-- RUANG KELUARGA END -->
+        <!-- RUANG MAKAN START -->
+        <div class="flex flex-col items-center box-content border-4 p-4 mr-8 self-end w-fit">
+            <h1 class="flex justify-center items-center font-bold">RUANG MAKAN</h1>
+            <img src="assets/images/off.png" width="100" height="auto;" class="grayscale" alt="" id="lampu4" />
+            <label for="default-toggle4" class="inline-flex items-center cursor-pointer">
+                <input type="checkbox" id="default-toggle4" class="sr-only peer" onchange="saklar2()">
+                <div
+                    class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                </div>
+                <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+            </label>
+        </div>
+        <!-- RUANG MAKAN END -->
+        <!-- RUANG TIDUR START -->
+        <div class="flex flex-row justify-center gap-1 box-content border-4 p-4 ml-8 w-fit">
+            <div class="flex flex-col justify-center items-center gap-4">
+                <div class="flex flex-col gap-4 self-start">
+                    <label for="toggle-grup2" class="inline-flex items-center cursor-pointer self-start">
+                        <input type="checkbox" id="toggle-grup2" class="sr-only peer" onchange="saklarGrup2()">
+                        <div
+                            class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                        </div>
+                        <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                    </label>
+                    <h1 class="flex justify-start items-ceter font-bold self-start">RUANG KAMAR</h1>
+                </div>
+                <!-- lampu 5 -->
+                <div class="flex flex-row items-ceter gap-10">
+                    <div class="flex flex-col items-center gap-4">
+                        <img src="assets/images/off.png" width="100" height="auto" class="grayscale" alt=""
+                            id="lampu5" />
+                        <label for="default-toggle5" class="inline-flex items-center cursor-pointer">
+                            <input type="checkbox" id="default-toggle5" class="sr-only peer" onchange="saklar3()">
+                            <div
+                                class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                            </div>
+                            <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                        </label>
+                    </div>
+
+
+                    <div class="flex flex-col items-center gap-4">
+                        <img src="assets/images/off.png" width="100" height="auto" class="grayscale" alt=""
+                            id="lampu6" />
+                        <label for="default-toggle6" class="inline-flex items-center cursor-pointer">
+                            <input type="checkbox" id="default-toggle6" class="sr-only peer" onchange="saklar3()">
+                            <div
+                                class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                            </div>
+                            <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- RUANG TIDUR END -->
+        <!-- RUANG TAMU START -->
+        <div class="flex flex-row justify-center gap-1 box-content border-4 p-4 mr-8 mb-8 self-end w-fit">
+            <div class="flex flex-row justify-center items-center gap-4">
+                <div class="flex flex-col gap-10 items-center">
+                    <label for="toggle-grup3" class="inline-flex items-center cursor-pointer translate-y-5">
+                        <input type="checkbox" id="toggle-grup3" class="sr-only peer" onchange="saklarGrup3()">
+                        <div
+                            class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                        </div>
+                        <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                    </label>
+                    <h1 class="flex justify-start items-ceter font-bold self-start">RUANG KAMAR</h1>
+                </div>
+                <!-- lampu7 -->
+                <div class="flex flex-col items-center gap-4">
+                    <img src="assets/images/off.png" width="100" height="auto" class="grayscale" alt="" id="lampu7" />
+                    <label for="default-toggle7" class="inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="default-toggle7" class="sr-only peer" onchange="saklar4()">
+                        <div
+                            class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                        </div>
+                        <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                    </label>
+                </div>
+                <!-- lampu 8 -->
+                <div class="flex flex-col items-center gap-4">
+                    <img src="assets/images/off.png" width="100" height="auto" class="grayscale" alt="" id="lampu8" />
+                    <label for="default-toggle8" class="inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="default-toggle8" class="sr-only peer" onchange="saklar4()">
+                        <div
+                            class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                        </div>
+                        <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                    </label>
+                </div>
+                <!-- lampu 9 -->
+                <div class="flex flex-col items-center gap-4">
+                    <img src="assets/images/off.png" width="100" height="auto" class="grayscale" alt="" id="lampu9" />
+                    <label for="default-toggle9" class="inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="default-toggle9" class="sr-only peer" onchange="saklar4()">
+                        <div
+                            class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                        </div>
+                        <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                    </label>
+                </div>
+                <!-- lampu10 -->
+                <div class="flex flex-col items center gap-4">
+                    <img src="assets/images/off.png" width="100" height="auto" class="grayscale" alt=""
+                        id="lampu10" /><img>
+                    <label for="default-toggle10" class="inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="default-toggle10" class="sr-only peer" onchange="saklar4()">
+                        <div
+                            class="relative w-11 h-6 bg-gray-300 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-400 dark:peer-focus-ring-blue-800 rounded-full peer dark:bg-gray-600 peer-checked:after:translate-x-full peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600">
+                        </div>
+                        <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- java script -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@5.0.0/dist/flowbite.min.js"></script>
+    <script src="saklar.js" type="text/javascript"></script>
+</body>
+
+</html>
